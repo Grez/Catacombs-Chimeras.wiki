@@ -1,5 +1,5 @@
 # Catacombs-Chimeras D&D Troops project
-This is a school project on FI MUNI for class PA165. UML diagrams, which analyses this project can be found on Project Analysis page 
+This is a school project on FI MUNI for class PA165. UML diagrams, which analyses this project can be found on [[Project Analysis|Project Analysis]] page. 
 
 ## Team members
 Tom Bartoň - team leader  
