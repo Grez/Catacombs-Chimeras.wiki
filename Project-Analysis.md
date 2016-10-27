@@ -1,5 +1,7 @@
 This page contains project analysis diagrams
 
-![Class Diagram](images/cd.png)
+## Class diagram
+![Class diagram](images/cd.png)
 
-![Use Case Diagram](images/uc.png)
+## Use case diagram
+![Use case diagram](images/uc.png)
