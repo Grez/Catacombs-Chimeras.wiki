@@ -14,6 +14,6 @@ Through Forgotten realms are wandering various troops of several heros trying to
 ## Project description
 This is a school project with point to learn how to work with Java technologies and frameworks. It uses [[Maven|https://maven.apache.org/]] for project management.
 
-So far this project implements three basic classes Hero, Role and Troop. These three entities are also provided with Data Access Objects interface for saving these classes as data. The interfaces are implemented according to JPA using [[Hibernate|http://hibernate.org/]] responsible for persisting them as entities in a database.
+So far this project implements three basic entities Hero, Role and Troop. These three entities are also provided with Data Access Objects. Data Access Objects are implemented according to JPA using [[Hibernate|http://hibernate.org/]].
 
 More functionalities, frameworks and classes will be provided later.
